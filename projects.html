@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse Simply Home Decorators' portfolio of interior design projects - modern living rooms, luxury bedrooms, contemporary kitchens and more">
+  <title>Projects Portfolio | Simply Home Decorators</title>
+  <link rel="stylesheet" href="projects.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Mobile Navigation Toggle -->
+  <div class="mobile-nav-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav__logo">
+      <img src="assets/logo.png" alt="Simply Home Decorators logo">
+      <h2>SIMPLY HOME</h2>
+      <p>DECORATORS</p>
+    </div>
+    <ul class="nav__links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT US</a></li>
+      <li><a href="projects.html" class="active">PROJECTS</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="contact1.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Our Portfolio</h1>
+      <p>Showcasing spaces we've transformed with passion and creativity</p>
+      <div class="scroll-indicator">
+        <span>Explore our work</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 5V19M12 19L19 12M12 19L5 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+  </header>
+
+  <!-- Projects Section -->
+  <section class="projects section">
+    <div class="section-container">
+      <!-- Filter Controls -->
+      <div class="projects-filter">
+        <h2>Our Projects</h2>
+        <p class="section-description">Browse through our curated collection of interior design transformations</p>
+        
+        <div class="filter-controls">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="living">Living Rooms</button>
+          <button class="filter-btn" data-filter="bedroom">Bedrooms</button>
+          <button class="filter-btn" data-filter="kitchen">Kitchens</button>
+          <button class="filter-btn" data-filter="outdoor">Outdoor Spaces</button>
+          <button class="filter-btn" data-filter="office">Office Spaces</button>
+        </div>
+        
+        <div class="sort-controls">
+          <label for="sort-select">Sort by:</label>
+          <select id="sort-select">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+            <option value="name">Project Name</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects__grid">
+        <!-- Project 1 -->
+        <div class="project__card" data-category="living" data-date="2024-03-15">
+          <div class="project-image">
+            <img src="assets/project1.jpeg" alt="Modern Living Room Design with warm tones and natural textures" />
+            <div class="project-overlay">
+              <button class="view-project-btn">View Project</button>
+            </div>
+            <span class="project-category">Living Room</span>
+          </div>
+          <div class="project__info">
+            <h3>Modern Living Room</h3>
+            <p>Minimalist design with warm tones and natural textures creating a cozy yet sophisticated atmosphere.</p>
+            <div class="project-meta">
+              <span class="project-date">March 2024</span>
+              <span class="project-location">North Vancouver</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project__card" data-category="bedroom" data-date="2024-02-10">
+          <div class="project-image">
+            <img src="assets/project2.jpg" alt="Luxury Bedroom Design with elegant interior and calming neutral shades" />
+            <div class="project-overlay">
+              <button class="view-project-btn">View Project</button>
+            </div>
+            <span class="project-category">Bedroom</span>
+          </div>
+          <div class="project__info">
+            <h3>Luxury Bedroom</h3>
+            <p>Elegant interior with calming neutral shades and cozy lighting for the ultimate relaxation space.</p>
+            <div class="project-meta">
+              <span class="project-date">February 2024</span>
+              <span class="project-location">West Vancouver</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project__card" data-category="kitchen" data-date="2024-01-22">
+          <div class="project-image">
+            <img src="assets/project3.jpg" alt="Contemporary Kitchen with functional and stylish design" />
+            <div class="project-overlay">
+              <button class="view-project-btn">View Project</button>
+            </div>
+            <span class="project-category">Kitchen</span>
+          </div>
+          <div class="project__info">
+            <h3>Contemporary Kitchen</h3>
+            <p>Functional and stylish kitchen space with sleek finishes and optimized workflow design.</p>
+            <div class="project-meta">
+              <span class="project-date">January 2024</span>
+              <span class="project-location">Downtown Vancouver</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project__card" data-category="outdoor" data-date="2023-11-05">
+          <div class="project-image">
+            <img src="assets/project4.jpeg" alt="Outdoor Patio designed for relaxation and gatherings" />
+            <div class="project-overlay">
+              <button class="view-project-btn">View Project</button>
+            </div>
+            <span class="project-category">Outdoor Space</span>
+          </div>
+          <div class="project__info">
+            <h3>Outdoor Patio</h3>
+            <p>Comfortable outdoor living space designed for relaxation and gatherings with weather-resistant materials.</p>
+            <div class="project-meta">
+              <span class="project-date">November 2023</span>
+              <span class="project-location">Coquitlam</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project__card" data-category="office" data-date="2023-09-18">
+          <div class="project-image">
+            <img src="assets/project5.jpg" alt="Office Workspace designed for productivity and comfort" />
+            <div class="project-overlay">
+              <button class="view-project-btn">View Project</button>
+            </div>
+            <span class="project-category">Office Space</span>
+          </div>
+          <div class="project__info">
+            <h3>Office Workspace</h3>
+            <p>Modern workspace designed for productivity and comfort with ergonomic furniture and optimal lighting.</p>
+            <div class="project-meta">
+              <span class="project-date">September 2023</span>
+              <span class="project-location">Burnaby</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project__card" data-category="living" data-date="2023-08-12">
+          <div class="project-image">
+            <img src="assets/project6.jpg" alt="Cozy Dining Area with rustic touches" />
+            <div class="project-overlay">
+              <button class="view-project-btn">View Project</button>
+            </div>
+            <span class="project-category">Dining Area</span>
+          </div>
+          <div class="project__info">
+            <h3>Cozy Dining Area</h3>
+            <p>A warm dining atmosphere with rustic touches, perfect for family meals and entertaining guests.</p>
+            <div class="project-meta">
+              <span class="project-date">August 2023</span>
+              <span class="project-location">Richmond</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Load More Button -->
+      <div class="load-more-container">
+        <button class="load-more-btn">Load More Projects</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Detail Modal -->
+  <div class="project-modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <div class="modal-body">
+        <div class="modal-images">
+          <div class="main-image">
+            <img src="" alt="" id="modal-main-img">
+          </div>
+          <div class="image-thumbnails">
+            <!-- Thumbnails will be added dynamically -->
+          </div>
+        </div>
+        <div class="modal-details">
+          <h2 id="modal-title"></h2>
+          <p class="modal-category" id="modal-category"></p>
+          <p class="modal-description" id="modal-description"></p>
+          <div class="modal-meta">
+            <div class="meta-item">
+              <span class="meta-label">Location:</span>
+              <span class="meta-value" id="modal-location"></span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Completed:</span>
+              <span class="meta-value" id="modal-date"></span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Scope:</span>
+              <span class="meta-value" id="modal-scope"></span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Design Style:</span>
+              <span class="meta-value" id="modal-style"></span>
+            </div>
+          </div>
+          <div class="modal-features">
+            <h3>Key Features</h3>
+            <ul id="modal-features">
+              <!-- Features will be added dynamically -->
+            </ul>
+          </div>
+          <div class="modal-actions">
+            <button class="btn-primary">Schedule a Consultation</button>
+            <button class="btn-secondary">View Similar Projects</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="section-container">
+      <h2>Inspired by Our Work?</h2>
+      <p>Let's collaborate to transform your space into something extraordinary</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn-primary">Start Your Project</a>
+        <a href="services.html" class="btn-secondary">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="assets/logo.png" alt="Simply Home Decorators logo">
+          <h3>SIMPLY HOME</h3>
+          <p>DECORATORS</p>
+        </div>
+        <div class="footer-links">
+          <div class="link-group">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="link-group">
+            <h4>Connect</h4>
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Facebook</a>
+            <a href="#">LinkedIn</a>
+          </div>
+          <div class="link-group">
+            <h4>Contact</h4>
+            <p>123 Design Avenue<br>North Vancouver, BC</p>
+            <p>info@simplyhome.com<br>(604) 555-1234</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Simply Home Decorators. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+</body>
+</html>

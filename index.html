@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simply Home Decorators - Transforming houses into dream homes with expert interior design">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Simply Home - Interior Design Studio</title>
+  </head>
+  <body>
+    <!-- Mobile Navigation Toggle -->
+    <div class="mobile-nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav>
+    <div class="nav__logo">
+      <img src="assets/logo.png" alt="Simply Home Decorators logo">
+      <h2>SIMPLY HOME</h2>
+      <p>DECORATORS</p>
+    </div>
+    <ul class="nav__links">
+      <li class="link"><a href="index.html" class="active">HOME</a></li>
+      <li class="link"><a href="about.html">ABOUT US</a></li>
+      <li class="link"><a href="projects.html">PROJECTS</a></li>
+      <li class="link"><a href="services.html">SERVICES</a></li>
+      <li class="link"><a href="contact1.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+    <header class="header">
+      <div class="section__container header__container">
+        <div class="header__content">
+          <h4>LIVE BEAUTIFULLY</h4>
+          <h1>Design that makes you feel <span>at home.</span></h1>
+          <button class="cta-button" onclick="window.location.href='contact.html'">
+            Start Your Project</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="section__container about__container">
+      <div class="about__content">
+        <p>
+          At Simply Home Decorators, we are passionate about transforming houses
+          into dream homes. With our expertise in interior design, we strive to
+          create spaces that reflect your unique style and personality, while
+          ensuring functionality and comfort.
+        </p>
+        <h4>
+          Our dedicated team works closely with clients to understand vision,
+          preferences, and lifestyle. Whether you're seeking a modern,
+          minimalist, rustic atmosphere, we bring your ideas to life.
+        </h4>
+        <p>
+          From concept to completion, we meticulously curate every aspect of the
+          design process. We carefully select colors, textures, furniture,
+          lighting, and decor elements to achieve the desired ambiance and
+          create a harmonious living environment.
+        </p>
+      </div>
+      <div class="about__image">
+        <img src="assets/about.jpg" alt="Interior design example by Simply Home Decorators" />
+      </div>
+    </section>
+
+    <section class="banner">
+      <div class="section__container banner__container">
+        <h4>Interior Design Studio</h4>
+        <p>Based in North Vancouver. B.C.</p>
+      </div>
+    </section>
+
+    <section class="section__container display__container">
+      <div class="display__col">
+        <div class="image-container">
+          <img src="assets/display-1.jpg" alt="Living room design project" />
+          <div class="image-overlay">
+            <a href="projects.html" class="overlay-link">View Project</a>
+          </div>
+        </div>
+        <div class="display__content">
+          <a href="projects.html"><p>view our</p>
+          <h4>PORTFOLIO</h4></a>
+        </div>
+        <div class="image-container">
+          <img src="assets/display-2.jpg" alt="Kitchen design project" />
+          <div class="image-overlay">
+            <a href="projects.html" class="overlay-link">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="display__col">
+        <div class="display__content">
+          <a href="about.html"><h4>ABOUT US</h4>
+          <p>who are we</p></a>
+        </div>
+        <div class="image-container">
+          <img src="assets/display-3.jpg" alt="Bedroom design project" />
+          <div class="image-overlay">
+            <a href="projects.html" class="overlay-link">View Project</a>
+          </div>
+        </div>
+        <div class="display__content">
+          <a href="services.html"><h4>SERVICES</h4>
+          <p>what we do</p></a>
+        </div>
+      </div>
+      <div class="display__col">
+        <div class="image-container">
+          <img src="assets/display-4.jpg" alt="Office space design" />
+          <div class="image-overlay">
+            <a href="projects.html" class="overlay-link">View Project</a>
+          </div>
+        </div>
+        <div class="display__content">
+          <a href="contact.html"><p>send us a</p>
+          <h4>MESSAGE</h4></a>
+        </div>
+        <div class="image-container">
+          <img src="assets/display-5.jpg" alt="Bathroom design project" />
+          <div class="image-overlay">
+            <a href="projects.html" class="overlay-link">View Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section (New) -->
+    <section class="section__container testimonials">
+      <h2>What Our Clients Say</h2>
+      <div class="testimonial-container">
+        <div class="testimonial">
+          <p>"Simply Home transformed our outdated living space into a modern sanctuary. Their attention to detail is exceptional!"</p>
+          <h4>- Sarah Johnson</h4>
+        </div>
+        <div class="testimonial">
+          <p>"Working with Simply Home was a pleasure from start to finish. They understood our vision perfectly."</p>
+          <h4>- Michael Chen</h4>
+        </div>
+        <div class="testimonial">
+          <p>"The team's creativity and professionalism exceeded our expectations. We couldn't be happier with the results."</p>
+          <h4>- Emily Rodriguez</h4>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="section__container footer__container">
+        <img src="assets/logo.png" alt="Simply Home Decorators logo" />
+        <h4>Ready to start your home decorating project?</h4>
+        <p>
+          Take the first step towards transforming your home by reaching out to
+          us for a consultation. Let us embark on this exciting journey together
+          to create a space that truly represents your style, personality, and
+          aspirations.
+        </p>
+        <button class="schedule-button">SCHEDULE YOUR CALL</button>
+        
+        <!-- Contact Form Modal -->
+        <div class="modal-overlay">
+          <div class="modal">
+            <span class="close-modal">&times;</span>
+            <h3>Schedule a Consultation</h3>
+            <form action="https://formsubmit.co/durgeshpol07@gmail.com" method="POST" class="contact-form">
+              <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" name="email" placeholder="Your Email" required>
+              </div>
+              <div class="form-group">
+                <input type="tel" name="phone" placeholder="Your Phone">
+              </div>
+              <div class="form-group">
+                <textarea name="message" placeholder="Tell us about your project" rows="4"></textarea>
+              </div>
+              <!-- Extra settings -->
+               <input type="hidden" name="_subject" value="New Consultation Request">
+               <input type="hidden" name="_captcha" value="false">
+               <input type="hidden" name="_template" value="table">
+               <button type="submit">Submit Request</button>
+            </form>
+
+        
+        <!-- Social Media Links -->
+        <div class="social-links">
+          <a href="#" aria-label="Follow us on Instagram">Instagram</a>
+          <a href="#" aria-label="Follow us on Pinterest">Pinterest</a>
+          <a href="#" aria-label="Follow us on Facebook">Facebook</a>
+          <a href="#" aria-label="Connect with us on LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+    <div class="footer__bar">
+      <p>Copyright © 2025 Durgesh Pol. All rights reserved.</p>
+    </div>
+    
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" aria-label="Scroll to top">↑</button>
+
+    <script>
+      // Mobile Navigation Toggle
+      document.querySelector('.mobile-nav-toggle').addEventListener('click', function() {
+        document.querySelector('nav').classList.toggle('nav-open');
+        this.classList.toggle('toggle-open');
+      });
+      
+      // Modal Functionality
+      const scheduleButton = document.querySelector('.schedule-button');
+      const modalOverlay = document.querySelector('.modal-overlay');
+      const closeModal = document.querySelector('.close-modal');
+      
+      scheduleButton.addEventListener('click', function() {
+        modalOverlay.style.display = 'flex';
+      });
+      
+      closeModal.addEventListener('click', function() {
+        modalOverlay.style.display = 'none';
+      });
+      
+      // Close modal when clicking outside
+      modalOverlay.addEventListener('click', function(e) {
+        if (e.target === modalOverlay) {
+          modalOverlay.style.display = 'none';
+        }
+      });
+      
+      // Scroll to Top Functionality
+      const scrollToTopButton = document.querySelector('.scroll-to-top');
+      
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          scrollToTopButton.classList.add('show');
+        } else {
+          scrollToTopButton.classList.remove('show');
+        }
+      });
+      
+      scrollToTopButton.addEventListener('click', function() {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
+      
+      // Form Submission
+      document.querySelector('.contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you for your inquiry! We will contact you shortly.');
+        modalOverlay.style.display = 'none';
+        this.reset();
+      });
+    </script>
+  </body>
+</html

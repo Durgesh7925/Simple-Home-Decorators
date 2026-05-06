@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Simply Home Decorators for your interior design project. Get in touch with our team today.">
+  <title>Contact Us | Simply Home Decorators</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preload" href="assets/contact-hero.jpg" as="image">
+</head>
+<body>
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Mobile Navigation Toggle -->
+  <div class="mobile-nav-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav__logo">
+      <img src="assets/logo.png" alt="Simply Home Decorators logo">
+      <h2>SIMPLY HOME</h2>
+      <p>DECORATORS</p>
+    </div>
+    <ul class="nav__links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT US</a></li>
+      <li><a href="projects.html">PROJECTS</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="contact1.html" class="active">CONTACT</a></li>
+    </ul>
+  </nav>
+  <!-- Hero Section -->
+  <header class="contact__hero" role="banner">
+    <div class="hero-content">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you! Let's bring your dream home to life.<br>
+        Have questions? <a href="#faq-section">Visit our FAQ section</a>.
+      </p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Contact Section -->
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <div class="section-container">
+        <div class="contact-container">
+          <div class="contact-info">
+            <span class="section-label">Get In Touch</span>
+            <h2 id="contact-heading">Let's Start Your Project</h2>
+            <p>Reach out to us for any inquiries about our services, pricing, or to schedule a consultation. Our team is ready to assist you in creating your perfect space.</p>
+            
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-text">
+                  <h3>Our Studio</h3>
+                  <p>123 Design Avenue<br>North Vancouver, BC V7M 1H9</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-text">
+                  <h3>Phone Number</h3>
+                  <p>+1 (604) 555-1234<br>Mon-Fri: 9:00 AM - 6:00 PM</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-text">
+                  <h3>Email Address</h3>
+                  <p>hello@simplyhome.com<br>info@simplyhome.com</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Follow us on Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Follow us on Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Follow us on Pinterest">
+                <i class="fab fa-pinterest"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Connect on LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+          
+          <div class="contact-form-container">
+            <h3>Send Us a Message</h3>
+            <form id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" name="lastName" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+              
+              <div class="form-group">
+                <label for="service">Service Interest</label>
+                <select id="service" name="service">
+                  <option value="">Select a service</option>
+                  <option value="residential">Residential Design</option>
+                  <option value="commercial">Commercial Design</option>
+                  <option value="consultation">Design Consultation</option>
+                  <option value="renovation">Home Renovation</option>
+                  <option value="furniture">Furniture Selection</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="budget">Project Budget</label>
+                <select id="budget" name="budget">
+                  <option value="">Select budget range</option>
+                  <option value="under-10k">Under $10,000</option>
+                  <option value="10k-25k">$10,000 - $25,000</option>
+                  <option value="25k-50k">$25,000 - $50,000</option>
+                  <option value="50k-100k">$50,000 - $100,000</option>
+                  <option value="over-100k">Over $100,000</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Project Details *</label>
+                <textarea id="message" name="message" placeholder="Tell us about your project, timeline, and any specific requirements..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+              
+             <a href="https://wa.me/918097665936" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+
+            </form>
+            
+            <div class="success-message" id="successMessage">
+              <i class="fas fa-check-circle"></i> Thank you! Your message has been sent successfully.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Map Section -->
+    <section class="map-section" aria-labelledby="map-heading">
+      <div class="section-container">
+        <h2 id="map-heading">Visit Our Studio</h2>
+        <div class="map-container">
+          <div class="map-placeholder">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Simply Home Decorators Studio</h3>
+            <p>123 Design Avenue, North Vancouver, BC V7M 1H9</p>
+            <p><i class="fas fa-phone"></i> +1 (604) 555-1234</p>
+            <p><i class="fas fa-clock"></i> Monday - Friday: 9:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq-section" aria-labelledby="faq-heading">
+      <div class="section-container">
+        <span class="section-label">Help Center</span>
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <div class="faq-question">
+              How long does a typical interior design project take?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              The timeline varies depending on the scope of your project. A single room redesign can take 4-6 weeks, while a full home renovation may take 3-6 months. During our initial consultation, we'll provide a detailed timeline based on your specific needs.
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <div class="faq-question">
+              What is your design process?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              Our process begins with an initial consultation to understand your vision, followed by concept development, design presentation, implementation, and final reveal. We work closely with you at every step to ensure your complete satisfaction.
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <div class="faq-question">
+              Do you work with existing furniture?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              Absolutely! We can incorporate your existing furniture into our designs or help you select new pieces that complement your space. We believe in creating sustainable designs that work with what you love.
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <div class="faq-question">
+              What areas do you serve?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              We primarily serve North Vancouver and the Greater Vancouver area. However, we also take on select projects throughout British Columbia. Contact us to discuss your location and project requirements.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="section-container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="assets/logo.png" alt="Simply Home Decorators logo" width="80" height="80">
+          <h3>SIMPLY HOME</h3>
+          <p>DECORATORS</p>
+        </div>
+        <div class="footer-links">
+          <div class="link-group">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="link-group">
+            <h4>Connect</h4>
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Facebook</a>
+            <a href="#">LinkedIn</a>
+          </div>
+          <div class="link-group">
+            <h4>Contact</h4>
+            <p>123 Design Avenue<br>North Vancouver, BC</p>
+            <p>hello@simplyhome.com<br>(604) 555-1234</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Simply Home Decorators. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Navigation Toggle
+    const mobileToggle = document.querySelector('.mobile-nav-toggle');
+    const nav = document.querySelector('nav');
+
+    mobileToggle.addEventListener('click', function() {
+      nav.classList.toggle('nav-open');
+      this.classList.toggle('toggle-open');
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', !expanded);
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 100) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+
+    // Close mobile menu when clicking on a link
+    document.querySelectorAll('.nav__links a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('nav-open');
+        mobileToggle.classList.remove('toggle-open');
+        mobileToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Form submission handling
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Show success message
+      const successMessage = document.getElementById('successMessage');
+      successMessage.style.display = 'block';
+      
+      // Reset form
+      this.reset();
+      
+      // Hide success message after 5 seconds
+      setTimeout(() => {
+        successMessage.style.display = 'none';
+      }, 5000);
+    });
+
+    // FAQ functionality
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        const faqItem = question.parentElement;
+        faqItem.classList.toggle('active');
+        
+        // Close other FAQ items
+        document.querySelectorAll('.faq-item').forEach(item => {
+          if (item !== faqItem) {
+            item.classList.remove('active');
+          }
+        });
+      });
+    });
+
+    // Keyboard navigation for mobile menu
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('nav-open')) {
+        nav.classList.remove('nav-open');
+        mobileToggle.classList.remove('toggle-open');
+        mobileToggle.setAttribute('aria-expanded', 'false');
+        mobileToggle.focus();
+      }
+    });
+  </script>
+</body>
+</html>
